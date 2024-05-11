@@ -30,6 +30,7 @@ p_03: Heating set temperature (0x32 -> 50 -> 50/2 -> 25(deg))
 p_05: Under the wind improvement of air conditioning (000000: OFF, 100000: automatic, 0F0000: swing, 140000: circulation ON (wind improvement OFF), 010000: 1st stage (top), 020000: 2nd stage, 0 30000: 3rd stage, 040000: 4th stage, 050000: 5th stage, 060000: 6th stage (bom)
 p_06: Air conditioning wind direction left and right (000000: OFF, 0F0000: swing)
 p_09: Air volume of air conditioning (0A00: automatic, 0B00: quiet, 0300: air volume 1, 0400: air volume 2, 0500: air volume 3, 0600: air volume 4, 0700: air volume 5)
+# The following two registers are not supported by smaller units
 p_0B: Air conditioning humidity (when p_0C is 01) (00:OFF, 0A:50%, 0B:55%, 0C:60%)
 p_0C: Humidity of air conditioning (00: OFF, 06: continuous, 01: ON (p_0B required))
 ```
