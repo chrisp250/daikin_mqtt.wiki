@@ -51,3 +51,5 @@ p_27: Automatic air volume (0A00: Automatic, 0B00: Quiet, 0300: Air volume 1, 04
 p_30: Dehumidifying humidity (if p_31 is 01) (00:OFF, 0A:50%, 0B:55%, 0C:60%)
 p_31: Humidity of dehumidification (00: OFF, 06: continuous, 01: ON (p_30 required))
 ```
+
+If anyone has the detail about other register, and how to interpret the data, please let me know and I'll add them here.
